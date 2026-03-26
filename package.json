@@ -1,0 +1,20 @@
+{
+  "name": "deploy-package",
+  "version": "1.0.0",
+  "description": "new app created for learning deployment",
+  "keywords": [
+    "node",
+    "deploy"
+  ],
+  "license": "ISC",
+  "author": "mandvi shukla",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1"
+  }
+}
